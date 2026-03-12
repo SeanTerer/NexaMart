@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - Nexamart</title>
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+
+</head>
+<body>
+    
+    <h1>WELCOME TO NEXAMART WEB APPLICATION</h1>
+
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Saepe molestias voluptatibus quibusdam cum id quasi! Iusto, tenetur quam? Provident ipsum ullam totam deleniti libero, sapiente ipsam rerum debitis et. Pariatur.
+    Consequuntur repellat, quae magnam itaque, quibusdam eaque quod placeat eos odit non nesciunt laboriosam velit numquam in eius nihil quo ipsam sed est? Vel aliquam tempora commodi nihil aspernatur voluptatem.
+    Minus quibusdam voluptatum distinctio nulla debitis fuga! Vero nisi ipsa eaque nihil asperiores magnam iste dolores quasi quaerat odio excepturi deserunt mollitia totam corrupti ipsam eveniet, libero voluptatem molestias aliquid.</p>
+
+
+    <img src="{% static 'images/image.png' %}" alt="">
+    <img src="{% static 'images/image2.jpeg' %}" alt="">
+    <img src="{% static 'images/image3.jpeg' %}" alt="">
+    <img src="{% static 'images/image4.jpeg' %}" alt="">
+    <img src="{% static 'images/image5.jpeg' %}" alt="">
+    <img src="{% static 'images/image6.jpeg' %}" alt="">
+    <img src="{% static 'images/image7.jpeg' %}" alt="">
+    <img src="{% static 'images/image8.jpeg' %}" alt="">
+
+    <button>SHOP NOW</button>
+
+    <a href="{% url 'services' %}" class="btn btn-success">Services</a>
+    <a href="{% url 'about' %}" class="btn btn-danger">About</a>
+    <a href="{% url 'contact' %}" class="btn btn-primary">Contact</a>
+    
+</body>
+</html>
